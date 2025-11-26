@@ -1,0 +1,3 @@
+*.php linguist-detectable=true
+*.css linguist-detectable=true
+*.php linguist-language=PHP
